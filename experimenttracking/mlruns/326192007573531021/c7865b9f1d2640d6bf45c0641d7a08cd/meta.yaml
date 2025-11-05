@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/experimenttracking/mlruns/326192007573531021/c7865b9f1d2640d6bf45c0641d7a08cd/artifacts
+end_time: 1762342890568
+entry_point_name: ''
+experiment_id: '326192007573531021'
+lifecycle_stage: active
+run_id: c7865b9f1d2640d6bf45c0641d7a08cd
+run_name: vaunted-rook-277
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762342884563
+status: 3
+tags: []
+user_id: Ayush Munot

@@ -1,0 +1,6 @@
+artifact_location: file:///E:/MLOPS/modelregistry/mlruns/312278492739462807
+creation_time: 1762346435505
+experiment_id: '312278492739462807'
+last_update_time: 1762346435505
+lifecycle_stage: active
+name: iris_model_registry_experiment

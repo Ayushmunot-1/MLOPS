@@ -1,0 +1,10 @@
+artifact_location: file:///E:/MLOPS/modelregistry/mlruns/953774387662304201/models/m-4239a1c3b8eb4eeaa873b523227bf05e/artifacts
+creation_timestamp: 1762359026715
+experiment_id: '953774387662304201'
+last_updated_timestamp: 1762359032196
+model_id: m-4239a1c3b8eb4eeaa873b523227bf05e
+model_type: null
+name: model
+source_run_id: 0b34cce168cf44adb0714f0d665b01c1
+status: 2
+status_message: null

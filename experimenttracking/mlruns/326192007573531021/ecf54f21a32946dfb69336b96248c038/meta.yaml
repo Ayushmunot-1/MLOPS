@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/experimenttracking/mlruns/326192007573531021/ecf54f21a32946dfb69336b96248c038/artifacts
+end_time: 1762342643125
+entry_point_name: ''
+experiment_id: '326192007573531021'
+lifecycle_stage: active
+run_id: ecf54f21a32946dfb69336b96248c038
+run_name: agreeable-ray-271
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762342637957
+status: 3
+tags: []
+user_id: Ayush Munot

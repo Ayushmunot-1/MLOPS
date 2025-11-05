@@ -1,0 +1,24 @@
+{
+  "os": "Windows-11-10.0.22631-SP0",
+  "python": "CPython 3.13.5",
+  "startedAt": "2025-11-05T11:59:33.719336Z",
+  "program": "E:\\MLOPS\\wandb\\wandb_tracking.py",
+  "codePath": "wandb_tracking.py",
+  "codePathLocal": "wandb_tracking.py",
+  "email": "ayushmunot2005@gmail.com",
+  "root": "E:\\MLOPS\\wandb",
+  "host": "LAPTOP-K4HVVTHK",
+  "executable": "E:\\MLOPS\\venv\\Scripts\\python.exe",
+  "cpu_count": 14,
+  "cpu_count_logical": 20,
+  "disk": {
+    "/": {
+      "total": "230686715904",
+      "used": "34699214848"
+    }
+  },
+  "memory": {
+    "total": "16849743872"
+  },
+  "writerId": "nwi6vke0quw7fkxinbt2xhy4gy5unalm"
+}

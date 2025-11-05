@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/modelregistry/mlruns/312278492739462807/ee2f2bc83916479cb6c226d6547e1f9f/artifacts
+end_time: 1762346441761
+entry_point_name: ''
+experiment_id: '312278492739462807'
+lifecycle_stage: active
+run_id: ee2f2bc83916479cb6c226d6547e1f9f
+run_name: serious-bird-855
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762346435900
+status: 3
+tags: []
+user_id: Ayush Munot

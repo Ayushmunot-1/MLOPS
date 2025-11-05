@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/modelregistry/mlruns/953774387662304201/e016f547fc8946e3b3cfde5830a8ad60/artifacts
+end_time: 1762350503166
+entry_point_name: ''
+experiment_id: '953774387662304201'
+lifecycle_stage: active
+run_id: e016f547fc8946e3b3cfde5830a8ad60
+run_name: dashing-flea-252
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762350497806
+status: 3
+tags: []
+user_id: Ayush Munot

@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/modelregistry/mlruns/953774387662304201/0b34cce168cf44adb0714f0d665b01c1/artifacts
+end_time: 1762359032309
+entry_point_name: ''
+experiment_id: '953774387662304201'
+lifecycle_stage: active
+run_id: 0b34cce168cf44adb0714f0d665b01c1
+run_name: clean-hawk-765
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762359026486
+status: 3
+tags: []
+user_id: Ayush Munot

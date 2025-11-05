@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/experimenttracking/mlruns/326192007573531021/1b85c8073e3f43c7a6210a948c76cf99/artifacts
+end_time: 1762342859210
+entry_point_name: ''
+experiment_id: '326192007573531021'
+lifecycle_stage: active
+run_id: 1b85c8073e3f43c7a6210a948c76cf99
+run_name: agreeable-bird-267
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762342853901
+status: 3
+tags: []
+user_id: Ayush Munot

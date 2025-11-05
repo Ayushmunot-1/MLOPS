@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/experimenttracking/mlruns/326192007573531021/a7d3fad81e77457a94035e35674b5b97/artifacts
+end_time: 1762342936552
+entry_point_name: ''
+experiment_id: '326192007573531021'
+lifecycle_stage: active
+run_id: a7d3fad81e77457a94035e35674b5b97
+run_name: crawling-mouse-5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762342930513
+status: 3
+tags: []
+user_id: Ayush Munot

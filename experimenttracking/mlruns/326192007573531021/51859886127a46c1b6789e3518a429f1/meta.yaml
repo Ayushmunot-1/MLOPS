@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/experimenttracking/mlruns/326192007573531021/51859886127a46c1b6789e3518a429f1/artifacts
+end_time: 1762345088862
+entry_point_name: ''
+experiment_id: '326192007573531021'
+lifecycle_stage: active
+run_id: 51859886127a46c1b6789e3518a429f1
+run_name: chill-mink-490
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762345081923
+status: 3
+tags: []
+user_id: Ayush Munot

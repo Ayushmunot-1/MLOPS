@@ -1,0 +1,6 @@
+artifact_location: file:///E:/MLOPS/experimenttracking/mlruns/326192007573531021
+creation_time: 1762342637613
+experiment_id: '326192007573531021'
+last_update_time: 1762342637613
+lifecycle_stage: active
+name: iris_random_forest_experiment

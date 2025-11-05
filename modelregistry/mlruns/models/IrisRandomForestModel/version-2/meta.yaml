@@ -1,0 +1,15 @@
+creation_timestamp: 1762361393214
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1762361483647
+model_id: m-67d01afbccaf4807a7f44749531c3ec7
+name: IrisRandomForestModel
+run_id: 909d0f10394e406b84de68373e62abf2
+run_link: null
+source: models:/m-67d01afbccaf4807a7f44749531c3ec7
+status: READY
+status_message: null
+storage_location: file:///E:/MLOPS/modelregistry/mlruns/953774387662304201/models/m-67d01afbccaf4807a7f44749531c3ec7/artifacts
+user_id: null
+version: 2

@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/modelregistry/mlruns/953774387662304201/909d0f10394e406b84de68373e62abf2/artifacts
+end_time: 1762361393281
+entry_point_name: ''
+experiment_id: '953774387662304201'
+lifecycle_stage: active
+run_id: 909d0f10394e406b84de68373e62abf2
+run_name: worried-pig-732
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762361387530
+status: 3
+tags: []
+user_id: Ayush Munot

@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLOPS/modelregistry/mlruns/312278492739462807/9ce69065ca7d4818b9c6dedd008f8000/artifacts
+end_time: 1762346828086
+entry_point_name: ''
+experiment_id: '312278492739462807'
+lifecycle_stage: active
+run_id: 9ce69065ca7d4818b9c6dedd008f8000
+run_name: clumsy-smelt-82
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762346821444
+status: 3
+tags: []
+user_id: Ayush Munot

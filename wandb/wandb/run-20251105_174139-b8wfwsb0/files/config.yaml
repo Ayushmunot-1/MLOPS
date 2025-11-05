@@ -1,0 +1,50 @@
+_wandb:
+    value:
+        cli_version: 0.22.3
+        e:
+            nhqos60b6c69wj0evltcfczx0sm75m1n:
+                codePath: wandb_tracking.py
+                codePathLocal: wandb_tracking.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                disk:
+                    /:
+                        total: "230686715904"
+                        used: "34699915264"
+                email: ayushmunot2005@gmail.com
+                executable: E:\MLOPS\venv\Scripts\python.exe
+                host: LAPTOP-K4HVVTHK
+                memory:
+                    total: "16849743872"
+                os: Windows-11-10.0.22631-SP0
+                program: E:\MLOPS\wandb\wandb_tracking.py
+                python: CPython 3.13.5
+                root: E:\MLOPS\wandb
+                startedAt: "2025-11-05T12:11:39.363079Z"
+                writerId: nhqos60b6c69wj0evltcfczx0sm75m1n
+        m: []
+        python_version: 3.13.5
+        t:
+            "1":
+                - 5
+                - 53
+            "2":
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+            "4": 3.13.5
+            "5": 0.22.3
+            "8":
+                - 3
+            "12": 0.22.3
+            "13": windows-amd64
+epochs:
+    value: 5
+max_depth:
+    value: 4
+n_estimators:
+    value: 100
+random_state:
+    value: 42
